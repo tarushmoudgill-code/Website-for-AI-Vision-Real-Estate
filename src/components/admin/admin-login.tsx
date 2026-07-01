@@ -48,13 +48,7 @@ export function AdminLogin() {
         />
         <div className="absolute inset-0 hero-overlay" />
         <div className="relative flex h-full flex-col justify-between p-12 text-white">
-          <div className="flex items-center gap-3">
-            <Image src="/logo.png" alt="A1 Vision Real Estate" width={44} height={44} className="h-11 w-auto shrink-0 object-contain" />
-            <div>
-              <p className="font-serif text-xl leading-tight text-white">A1 Vision Real Estate</p>
-              <p className="text-xs text-white/70">Premium Real Estate</p>
-            </div>
-          </div>
+          <Image src="/logo.png" alt="A1 Vision Real Estate" width={220} height={70} className="h-14 w-auto shrink-0 object-contain" />
 
           <div className="max-w-md">
             <p className="font-serif text-4xl leading-tight">
@@ -77,10 +71,10 @@ export function AdminLogin() {
         <Card className="w-full max-w-md border-none shadow-luxe">
           <CardHeader className="space-y-3 text-center">
             <div className="mx-auto lg:hidden">
-              <Image src="/logo.png" alt="A1 Vision Real Estate" width={48} height={48} className="h-12 w-auto object-contain" />
+              <Image src="/logo.png" alt="A1 Vision Real Estate" width={200} height={64} className="h-14 w-auto object-contain" />
             </div>
             <div>
-              <h1 className="font-serif text-2xl">A1 Vision Real Estate — Staff Portal</h1>
+              <h1 className="font-serif text-2xl">Staff Portal</h1>
               <p className="mt-1 text-sm text-muted-foreground">
                 Sign in to access the administration dashboard.
               </p>

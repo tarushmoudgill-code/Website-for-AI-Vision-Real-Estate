@@ -32,18 +32,13 @@ export function Footer() {
         <div className="grid gap-10 md:grid-cols-2 lg:grid-cols-4">
           {/* Brand */}
           <div>
-            <div className="flex items-center gap-2.5">
-              <Image
-                src="/logo.png"
-                alt="A1 Vision Real Estate logo"
-                width={40}
-                height={40}
-                className="h-10 w-auto shrink-0 object-contain"
-              />
-              <span className="font-serif text-lg font-bold text-white">
-                A1 Vision Real Estate
-              </span>
-            </div>
+            <Image
+              src="/logo.png"
+              alt="A1 Vision Real Estate"
+              width={260}
+              height={80}
+              className="h-16 w-auto shrink-0 object-contain sm:h-20"
+            />
             <p className="mt-4 text-sm leading-relaxed text-white/60">
               Melbourne's trusted premium real estate team. Buying, selling,
               renting and investing — backed by 15 years of record-setting

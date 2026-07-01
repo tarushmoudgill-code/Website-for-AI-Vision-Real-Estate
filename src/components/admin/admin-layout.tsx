@@ -141,14 +141,11 @@ function NavList({
 
 function BrandMark() {
   return (
-    <div className="flex items-center gap-2.5">
-      <Image src="/logo.png" alt="A1 Vision Real Estate" width={36} height={36} className="h-9 w-auto shrink-0 object-contain" />
-      <div className="leading-tight">
-        <p className="font-serif text-base text-sidebar-foreground">A1 Vision Real Estate</p>
-        <p className="text-[10px] uppercase tracking-wider text-sidebar-foreground/60">
-          Admin
-        </p>
-      </div>
+    <div className="flex flex-col gap-1">
+      <Image src="/logo.png" alt="A1 Vision Real Estate" width={180} height={56} className="h-12 w-auto shrink-0 object-contain sm:h-14" />
+      <p className="text-[10px] uppercase tracking-[0.2em] text-gold">
+        Staff Portal
+      </p>
     </div>
   );
 }

@@ -52,29 +52,21 @@ export function Navbar() {
           : "bg-background/70 backdrop-blur-sm"
       }`}
     >
-      <div className="container-tight flex h-16 items-center justify-between gap-4 lg:h-20">
+      <div className="container-tight flex h-20 items-center justify-between gap-4 lg:h-24">
         {/* Logo */}
         <button
           onClick={() => go("home")}
-          className="flex items-center gap-2.5"
+          className="flex items-center"
           aria-label="A1 Vision Real Estate home"
         >
           <Image
             src="/logo.png"
-            alt="A1 Vision Real Estate logo"
-            width={44}
-            height={44}
-            className="h-10 w-auto shrink-0 object-contain"
+            alt="A1 Vision Real Estate"
+            width={300}
+            height={96}
+            className="h-16 w-auto shrink-0 object-contain lg:h-20"
             priority
           />
-          <span className="flex flex-col leading-none">
-            <span className="font-serif text-lg font-bold tracking-tight text-primary">
-              A1 Vision Real Estate
-            </span>
-            <span className="text-[10px] uppercase tracking-[0.2em] text-muted-foreground">
-              {BUSINESS.tagline}
-            </span>
-          </span>
         </button>
 
         {/* Desktop nav */}

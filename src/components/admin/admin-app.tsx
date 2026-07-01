@@ -31,11 +31,8 @@ function Splash() {
   return (
     <div className="grid min-h-screen place-items-center bg-sidebar">
       <div className="flex flex-col items-center gap-4 text-sidebar-foreground">
-        <Image src="/logo.png" alt="A1 Vision Real Estate" width={56} height={56} className="h-14 w-auto animate-pulse object-contain" />
-        <div className="text-center">
-          <p className="font-serif text-lg">A1 Vision Real Estate</p>
-          <p className="text-xs text-sidebar-foreground/70">Loading staff portal…</p>
-        </div>
+        <Image src="/logo.png" alt="A1 Vision Real Estate" width={240} height={80} className="h-16 w-auto animate-pulse object-contain sm:h-20" />
+        <p className="text-xs text-sidebar-foreground/70">Loading staff portal…</p>
       </div>
     </div>
   );
