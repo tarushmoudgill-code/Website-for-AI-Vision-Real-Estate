@@ -1,6 +1,7 @@
 import { NextResponse } from "next/server";
 import { db } from "@/lib/db";
-import { adminHandler, parseBody, audit } from "@/lib/api";
+import { adminHandler, parseBody } from "@/lib/api";
+import { audit } from "@/lib/auth";
 
 export const GET = adminHandler(async () => {
   let s = await db.siteSettings.findUnique({ where: { id: "singleton" } });

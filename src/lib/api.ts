@@ -1,5 +1,8 @@
 import { NextResponse } from "next/server";
-import { requireAuth, type SessionPayload } from "@/lib/auth";
+import { requireAuth, audit, type SessionPayload } from "@/lib/auth";
+
+// Re-export audit so admin route files can import it from a single module.
+export { audit };
 
 export type Ctx = { session: SessionPayload; params: Record<string, string> };
 

@@ -1,6 +1,7 @@
 import { NextResponse } from "next/server";
 import { db } from "@/lib/db";
-import { adminHandler, parseBody, parseJson, audit } from "@/lib/api";
+import { adminHandler, parseBody, parseJson } from "@/lib/api";
+import { audit } from "@/lib/auth";
 
 export const GET = adminHandler(async (ctx) => {
   const property = await db.property.findUnique({

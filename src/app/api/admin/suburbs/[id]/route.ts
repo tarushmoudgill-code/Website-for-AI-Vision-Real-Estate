@@ -1,6 +1,7 @@
 import { NextResponse } from "next/server";
 import { db } from "@/lib/db";
-import { adminHandler, parseBody, audit } from "@/lib/api";
+import { adminHandler, parseBody } from "@/lib/api";
+import { audit } from "@/lib/auth";
 
 export const PATCH = adminHandler(async (ctx, req) => {
   const b = await parseBody<Record<string, unknown>>(req);

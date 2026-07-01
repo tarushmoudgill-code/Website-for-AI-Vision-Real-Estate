@@ -1,5 +1,6 @@
 import { NextResponse } from "next/server";
-import { adminHandler, audit } from "@/lib/api";
+import { adminHandler } from "@/lib/api";
+import { audit } from "@/lib/auth";
 import { runSeed } from "@/lib/seed";
 
 export const POST = adminHandler(async (ctx) => {
