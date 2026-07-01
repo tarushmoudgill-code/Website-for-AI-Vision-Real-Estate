@@ -7,62 +7,9 @@ import { useRouter } from "@/store/router";
 import { useAuth, type AuthUser } from "@/store/auth";
 import { AdminLogin } from "@/components/admin/admin-login";
 import { AdminLayout } from "@/components/admin/admin-layout";
+import { canAccessSection } from "@/lib/admin-rbac";
 
 type Role = AuthUser["role"];
-
-// Mirrors server-side ROLE_ACCESS in src/lib/auth.ts (client-side gate).
-// Items not in this list for a role are hidden from the sidebar and
-// navigation to them is blocked with a "no access" panel.
-const SECTION_ACCESS: Record<Role, string[]> = {
-  ADMIN: [
-    "dashboard",
-    "properties",
-    "inspections",
-    "leads",
-    "customers",
-    "blog",
-    "testimonials",
-    "contacts",
-    "team",
-    "suburbs",
-    "reports",
-    "settings",
-    "audit",
-  ],
-  AGENT: [
-    "dashboard",
-    "properties",
-    "inspections",
-    "leads",
-    "customers",
-    "blog",
-    "testimonials",
-    "contacts",
-    "reports",
-    "suburbs",
-    "audit",
-  ],
-  PROPERTY_MANAGER: [
-    "dashboard",
-    "properties",
-    "inspections",
-    "leads",
-    "customers",
-    "reports",
-  ],
-  MARKETING: [
-    "dashboard",
-    "blog",
-    "testimonials",
-    "contacts",
-    "suburbs",
-    "reports",
-  ],
-};
-
-export function canAccessSection(role: Role, section: string): boolean {
-  return SECTION_ACCESS[role]?.includes(section) ?? false;
-}
 
 // Lazy-load each section to keep the admin bundle reasonable.
 const DashboardPage = dynamic(() => import("@/components/admin/pages/dashboard-page").then((m) => m.DashboardPage), { ssr: false });

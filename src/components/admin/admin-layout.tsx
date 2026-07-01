@@ -23,7 +23,7 @@ import {
 } from "lucide-react";
 import { useRouter } from "@/store/router";
 import { useAuth, type AuthUser } from "@/store/auth";
-import { canAccessSection } from "@/components/admin/admin-app";
+import { canAccessSection } from "@/lib/admin-rbac";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
