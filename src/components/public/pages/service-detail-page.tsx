@@ -220,7 +220,7 @@ export function ServiceDetailPage({ slug }: { slug: string }) {
           <h1 className="font-serif text-3xl font-semibold">Service not found</h1>
           <p className="text-muted-foreground">
             We couldn&apos;t find the service you&apos;re looking for. Browse all our
-            services to see what AI Homes can do for you.
+            services to see what A1 Homes can do for you.
           </p>
           <Button onClick={() => navigate("services")} className="bg-gold text-gold-foreground hover:bg-gold/90">
             <ArrowLeft size={16} /> All services

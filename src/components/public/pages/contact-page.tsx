@@ -367,7 +367,7 @@ export function ContactPage() {
           <SectionHeading
             eyebrow="Our Offices"
             title="Visit us in person"
-            description="Three convenient locations across Sydney — pop in for a coffee and a chat about your property goals."
+            description="Three convenient locations across Melbourne — pop in for a coffee and a chat about your property goals."
             align="center"
           />
           <div className="mt-12 grid gap-6 md:grid-cols-3">
@@ -399,15 +399,15 @@ export function ContactPage() {
       <section className="container-tight py-16 sm:py-24">
         <SectionHeading
           eyebrow="Find Us"
-          title="Sydney CBD head office"
-          description="Conveniently located in the heart of the Sydney CBD, a short walk from Martin Place and Wynyard stations."
+          title="Melbourne CBD head office"
+          description="Conveniently located in the heart of the Melbourne CBD, a short walk from Flinders Street and Southern Cross stations."
           align="center"
         />
         <Card className="mt-10 overflow-hidden p-0">
           <div className="relative aspect-[16/9] w-full">
             <iframe
-              title="AI Homes Sydney office map"
-              src="https://www.google.com/maps?q=88+Pitt+Street+Sydney+NSW+2000&output=embed"
+              title="A1 Homes Melbourne office map"
+              src="https://www.google.com/maps?q=120+Collins+Street+Melbourne+VIC+3000&output=embed"
               className="absolute inset-0 h-full w-full border-0"
               loading="lazy"
               referrerPolicy="no-referrer-when-downgrade"

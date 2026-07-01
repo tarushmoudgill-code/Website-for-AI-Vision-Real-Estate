@@ -58,14 +58,14 @@ export function Navbar() {
         <button
           onClick={() => go("home")}
           className="flex items-center gap-2.5"
-          aria-label="AI Homes home"
+          aria-label="A1 Homes home"
         >
           <span className="grid h-9 w-9 place-items-center rounded-md bg-primary text-primary-foreground">
             <Building2 size={18} />
           </span>
           <span className="flex flex-col leading-none">
             <span className="font-serif text-lg font-bold tracking-tight text-primary">
-              AI Homes
+              A1 Homes
             </span>
             <span className="text-[10px] uppercase tracking-[0.2em] text-muted-foreground">
               {BUSINESS.tagline}

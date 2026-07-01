@@ -43,8 +43,8 @@ const LOAN_TERMS = [
 ];
 
 /**
- * NSW stamp duty estimate (general rate, no concessions).
- * Source: NSW Revenue slab-based formula. Labelled estimate only.
+ * Victorian stamp duty estimate (general rate, no concessions).
+ * Source: Victorian State Revenue slab-based formula. Labelled estimate only.
  */
 function nswStampDuty(value: number): number {
   const V = Math.max(0, Math.round(value));
@@ -423,7 +423,7 @@ export function MortgageCalculatorPage() {
               <dl className="space-y-3 text-sm">
                 <div className="flex items-center justify-between">
                   <dt className="flex items-center gap-2 text-muted-foreground">
-                    <Receipt size={15} className="text-gold" /> NSW stamp duty
+                    <Receipt size={15} className="text-gold" /> Victorian stamp duty
                   </dt>
                   <dd className="font-semibold">
                     {formatPrice(Math.round(calc.stampDuty))}
@@ -447,7 +447,7 @@ export function MortgageCalculatorPage() {
               </dl>
               <p className="mt-4 flex items-start gap-1.5 text-xs text-muted-foreground">
                 <Info size={13} className="mt-0.5 shrink-0" />
-                Stamp duty uses standard NSW rates and excludes concessions,
+                Stamp duty uses standard Victorian rates and excludes concessions,
                 grants and exemptions. This is an estimate only — speak to a
                 conveyancer for an exact figure.
               </p>

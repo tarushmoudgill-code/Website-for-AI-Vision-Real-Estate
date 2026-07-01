@@ -98,7 +98,7 @@ export function BlogDetailPage({ slug }: { slug: string }) {
   const { post, related } = data;
   const mins = readTime(post.content);
   const shareUrl =
-    typeof window !== "undefined" ? window.location.href : `https://aihomes.com.au/blog/${post.slug}`;
+    typeof window !== "undefined" ? window.location.href : `https://a1homes.com.au/blog/${post.slug}`;
   const shareTitle = encodeURIComponent(post.title);
   const shareLink = encodeURIComponent(shareUrl);
 
@@ -172,14 +172,14 @@ export function BlogDetailPage({ slug }: { slug: string }) {
           <div className="mt-6 flex flex-wrap items-center gap-4 border-y border-border py-4">
             <div className="flex items-center gap-2">
               <Avatar className="h-9 w-9 border border-gold/30">
-                <AvatarImage src={undefined} alt={post.author?.name || "AI Homes"} />
+                <AvatarImage src={undefined} alt={post.author?.name || "A1 Homes"} />
                 <AvatarFallback className="bg-primary/10 font-serif text-xs text-primary">
                   {(post.author?.name || "AI").charAt(0)}
                 </AvatarFallback>
               </Avatar>
               <div className="text-sm">
                 <p className="font-medium text-foreground">
-                  {post.author?.name || "AI Homes Editorial"}
+                  {post.author?.name || "A1 Homes Editorial"}
                 </p>
                 <p className="text-xs text-muted-foreground">Real Estate Writer</p>
               </div>
@@ -312,7 +312,7 @@ export function BlogDetailPage({ slug }: { slug: string }) {
         <div className="container-tight py-12">
           <Card className="mx-auto flex max-w-3xl flex-col items-start gap-4 p-6 sm:flex-row sm:items-center sm:p-8">
             <Avatar className="h-16 w-16 border border-gold/30">
-              <AvatarImage src={undefined} alt={post.author?.name || "AI Homes"} />
+              <AvatarImage src={undefined} alt={post.author?.name || "A1 Homes"} />
               <AvatarFallback className="bg-primary/10 font-serif text-xl text-primary">
                 {(post.author?.name || "AI").charAt(0)}
               </AvatarFallback>
@@ -322,12 +322,12 @@ export function BlogDetailPage({ slug }: { slug: string }) {
                 Written by
               </p>
               <h3 className="font-serif text-xl font-semibold text-foreground">
-                {post.author?.name || "AI Homes Editorial"}
+                {post.author?.name || "A1 Homes Editorial"}
               </h3>
               <p className="mt-1 text-sm leading-relaxed text-muted-foreground">
-                {post.author?.name || "The AI Homes team"} writes practical,
+                {post.author?.name || "The A1 Homes team"} writes practical,
                 data-backed property insights for buyers, sellers and investors
-                across Sydney. Talk to us for tailored advice on your next move.
+                across Melbourne. Talk to us for tailored advice on your next move.
               </p>
             </div>
             <Button

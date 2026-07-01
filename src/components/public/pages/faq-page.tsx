@@ -57,7 +57,7 @@ export function FaqPage() {
           </h1>
           <p className="mx-auto mt-6 max-w-2xl text-base leading-relaxed text-white/80">
             Answers to the most common questions about buying, selling, renting and
-            investing with AI Homes. Can&apos;t find what you&apos;re looking for?
+            investing with A1 Homes. Can&apos;t find what you&apos;re looking for?
             We&apos;re only a phone call away.
           </p>
         </div>

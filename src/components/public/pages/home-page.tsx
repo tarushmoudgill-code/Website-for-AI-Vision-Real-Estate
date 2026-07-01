@@ -90,8 +90,8 @@ export function HomePage() {
   }, []);
 
   const trustBadges = [
-    { icon: ShieldCheck, title: "Licensed & Insured", text: "Fully licensed NSW agents" },
-    { icon: Award, title: "Award Winning", text: "REINSW Excellence 2024" },
+    { icon: ShieldCheck, title: "Licensed & Insured", text: "Fully licensed Victorian agents" },
+    { icon: Award, title: "Award Winning", text: "REIV Excellence 2024" },
     { icon: Users, title: "1,800+ Families", text: "Successfully settled" },
     { icon: TrendingUp, title: "$2.4B+ Sold", text: "In property sales" },
   ];
@@ -109,7 +109,7 @@ export function HomePage() {
       <section className="relative flex min-h-[88vh] items-center overflow-hidden">
         <Image
           src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1920&q=80"
-          alt="Luxury Sydney home"
+          alt="Luxury Melbourne home"
           fill
           priority
           sizes="100vw"
@@ -119,14 +119,14 @@ export function HomePage() {
         <div className="container-tight relative z-10 py-20">
           <div className="max-w-2xl">
             <Badge className="mb-5 border-gold/40 bg-white/10 text-gold backdrop-blur">
-              <Sparkles size={13} className="mr-1" /> Sydney's Premium Real Estate Team
+              <Sparkles size={13} className="mr-1" /> Melbourne's Premium Real Estate Team
             </Badge>
             <h1 className="font-serif text-4xl font-bold leading-[1.1] text-white sm:text-5xl lg:text-6xl">
               Find a place you'll love to call home
             </h1>
             <p className="mt-5 max-w-xl text-lg text-white/80">
               Buy, sell, rent and invest with confidence. Backed by 15 years of
-              record-setting results across Sydney's most sought-after suburbs.
+              record-setting results across Melbourne's most sought-after suburbs.
             </p>
 
             {/* Search bar */}
@@ -212,7 +212,7 @@ export function HomePage() {
             <SectionHeading
               eyebrow="Handpicked for you"
               title="Featured Properties"
-              description="A curated selection of our finest current listings across Sydney."
+              description="A curated selection of our finest current listings across Melbourne."
             />
             <Button
               variant="outline"
@@ -298,9 +298,9 @@ export function HomePage() {
           <div className="grid gap-10 lg:grid-cols-2 lg:items-center">
             <div>
               <SectionHeading
-                eyebrow="Explore Sydney"
+                eyebrow="Explore Melbourne"
                 title="Suburb Guides"
-                description="Discover median prices, growth rates, amenities and lifestyle insights for Sydney's top suburbs."
+                description="Discover median prices, growth rates, amenities and lifestyle insights for Melbourne's top suburbs."
               />
               <div className="mt-6 grid gap-3 sm:grid-cols-2">
                 {suburbs.slice(0, 6).map((s) => (
@@ -374,7 +374,7 @@ export function HomePage() {
                 );
               })}
               <div className="absolute bottom-3 left-3 rounded-md bg-white/90 px-3 py-1.5 text-xs font-medium text-foreground backdrop-blur">
-                Sydney Metro · {suburbs.length} suburbs
+                Melbourne Metro · {suburbs.length} suburbs
               </div>
             </div>
           </div>
@@ -420,7 +420,7 @@ export function HomePage() {
             <SectionHeading
               align="center"
               eyebrow="Client stories"
-              title="Loved by Sydney homeowners"
+              title="Loved by Melbourne homeowners"
               description="Real results, real reviews from the families we've helped move."
             />
           </div>
@@ -513,7 +513,7 @@ export function HomePage() {
           <SectionHeading
             align="center"
             eyebrow="Stay connected"
-            title="Follow AI Homes"
+            title="Follow A1 Homes"
             description="Market insights, new listings and behind-the-scenes — join our community."
           />
           <div className="flex gap-3">

@@ -491,7 +491,7 @@ export function BlogAdmin() {
                 <Input
                   value={form.tags}
                   onChange={(e) => setForm({ ...form, tags: e.target.value })}
-                  placeholder="sydney, market, auction"
+                  placeholder="melbourne, market, auction"
                 />
               </div>
               <div className="space-y-2">

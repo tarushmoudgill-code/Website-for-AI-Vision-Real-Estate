@@ -208,8 +208,8 @@ export function TestimonialsPage() {
             Client Reviews
           </h1>
           <p className="mx-auto mt-6 max-w-2xl text-base leading-relaxed text-white/80">
-            Don&apos;t just take our word for it — hear what Sydney families have to
-            say about working with AI Homes.
+            Don&apos;t just take our word for it — hear what Melbourne families have to
+            say about working with A1 Homes.
           </p>
           <div className="mt-8 inline-flex items-center gap-3 rounded-full bg-white/10 px-5 py-2.5 backdrop-blur">
             <StarRating rating={5} size={18} />
@@ -336,7 +336,7 @@ export function TestimonialsPage() {
               <SectionHeading
                 eyebrow="Share Your Experience"
                 title="Leave a Review"
-                description="We'd love to hear about your experience with AI Homes. Your review helps other Sydney families make confident decisions — and keeps us on our toes."
+                description="We'd love to hear about your experience with A1 Homes. Your review helps other Melbourne families make confident decisions — and keeps us on our toes."
               />
               <div className="mt-6 flex items-start gap-3 rounded-lg border border-gold/30 bg-background p-4">
                 <CheckCircle2 size={20} className="mt-0.5 shrink-0 text-gold" />
@@ -356,7 +356,7 @@ export function TestimonialsPage() {
                   </div>
                   <div className="grid gap-2">
                     <Label htmlFor="r-location">Location</Label>
-                    <Input id="r-location" value={rLocation} onChange={(e) => setRLocation(e.target.value)} placeholder="Bondi, NSW" />
+                    <Input id="r-location" value={rLocation} onChange={(e) => setRLocation(e.target.value)} placeholder="Brighton, VIC" />
                   </div>
                   <div className="grid gap-2 sm:grid-cols-2">
                     <div className="grid gap-2">
@@ -406,7 +406,7 @@ export function TestimonialsPage() {
               Ready to write your own success story?
             </h2>
             <p className="mx-auto max-w-xl text-white/80">
-              Join the 1,800+ Sydney families who&apos;ve trusted AI Homes with their
+              Join the 1,800+ Melbourne families who&apos;ve trusted A1 Homes with their
               next move. Get in touch today.
             </p>
             <div className="flex flex-wrap justify-center gap-3">

@@ -18,7 +18,7 @@ export const POST = adminHandler(async (ctx, req) => {
   const created = await db.suburb.create({
     data: {
       name: String(b.name || ""),
-      state: String(b.state || "NSW"),
+      state: String(b.state || "VIC"),
       postcode: String(b.postcode || ""),
       description: String(b.description || ""),
       medianPrice: Number(b.medianPrice) || 0,

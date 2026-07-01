@@ -38,7 +38,7 @@ function Splash() {
         <span className="grid h-12 w-12 animate-pulse place-items-center rounded-lg bg-primary text-primary-foreground">
           <Building2 size={22} />
         </span>
-        <p className="text-sm">Loading AI Homes…</p>
+        <p className="text-sm">Loading A1 Homes…</p>
       </div>
     </div>
   );

@@ -453,7 +453,7 @@ export function TeamAdmin() {
                 <Input
                   value={form.suburbs}
                   onChange={(e) => setForm({ ...form, suburbs: e.target.value })}
-                  placeholder="Bondi, Coogee"
+                  placeholder="Brighton, Brighton"
                 />
               </div>
               <div className="space-y-2">

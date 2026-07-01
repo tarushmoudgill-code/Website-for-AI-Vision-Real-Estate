@@ -1,37 +1,37 @@
-// Central constants & static content for AI Homes
+// Central constants & static content for A1 Homes
 
 export const BUSINESS = {
-  name: "AI Homes",
+  name: "A1 Homes",
   tagline: "Premium Real Estate",
-  phone: "+61 2 9000 0000",
-  email: "hello@aihomes.com.au",
-  address: "Level 12, 88 Pitt Street, Sydney NSW 2000",
+  phone: "+61 3 9000 0000",
+  email: "hello@a1homes.com.au",
+  address: "Level 8, 120 Collins Street, Melbourne VIC 3000",
   hours: "Mon–Fri 8:30am–6pm · Sat 9am–4pm",
   abn: "12 345 678 901",
   offices: [
     {
-      name: "Sydney CBD (Head Office)",
-      address: "Level 12, 88 Pitt Street, Sydney NSW 2000",
-      phone: "+61 2 9000 0000",
+      name: "Melbourne CBD (Head Office)",
+      address: "Level 8, 120 Collins Street, Melbourne VIC 3000",
+      phone: "+61 3 9000 0000",
     },
     {
-      name: "North Shore",
-      address: "Shop 4, 2 Pacific Highway, North Sydney NSW 2060",
-      phone: "+61 2 9000 0001",
+      name: "South Yarra",
+      address: "Shop 4, 500 Chapel Street, South Yarra VIC 3141",
+      phone: "+61 3 9000 0001",
     },
     {
-      name: "Eastern Suburbs",
-      address: "118 Crown Street, Bondi Junction NSW 2022",
-      phone: "+61 2 9000 0002",
+      name: "Bayside",
+      address: "2 Bay Street, Brighton VIC 3186",
+      phone: "+61 3 9000 0002",
     },
   ],
 };
 
 export const SOCIAL = {
-  facebook: "https://facebook.com/aihomes",
-  instagram: "https://instagram.com/aihomes",
-  linkedin: "https://linkedin.com/company/aihomes",
-  youtube: "https://youtube.com/@aihomes",
+  facebook: "https://facebook.com/a1homes",
+  instagram: "https://instagram.com/a1homes",
+  linkedin: "https://linkedin.com/company/a1homes",
+  youtube: "https://youtube.com/@a1homes",
 };
 
 export const PROPERTY_TYPES = [
@@ -299,7 +299,7 @@ export const FAQS = [
   },
   {
     q: "What areas do you service?",
-    a: "We cover Sydney metro and key growth corridors across NSW, with offices in Sydney CBD, North Shore and the Eastern Suburbs. Contact us about properties outside these areas.",
+    a: "We cover Melbourne metro and key growth corridors across Victoria, with offices in the Melbourne CBD, South Yarra and Bayside. Contact us about properties outside these areas.",
   },
 ];
 

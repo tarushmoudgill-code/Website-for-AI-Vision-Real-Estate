@@ -15,7 +15,7 @@ import { Separator } from "@/components/ui/separator";
 export function AdminLogin() {
   const navigate = useRouter((s) => s.navigate);
   const login = useAuth((s) => s.login);
-  const [email, setEmail] = useState("admin@aihomes.com.au");
+  const [email, setEmail] = useState("admin@a1homes.com.au");
   const [password, setPassword] = useState("admin123");
   const [loading, setLoading] = useState(false);
 
@@ -42,7 +42,7 @@ export function AdminLogin() {
       <div className="relative hidden overflow-hidden lg:block">
         <img
           src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1600&q=80"
-          alt="AI Homes luxury property"
+          alt="A1 Homes luxury property"
           className="absolute inset-0 h-full w-full object-cover"
         />
         <div className="absolute inset-0 hero-overlay" />
@@ -52,7 +52,7 @@ export function AdminLogin() {
               <Building2 size={22} />
             </span>
             <div>
-              <p className="font-serif text-xl leading-tight">AI Homes</p>
+              <p className="font-serif text-xl leading-tight">A1 Homes</p>
               <p className="text-xs text-white/70">Premium Real Estate</p>
             </div>
           </div>
@@ -68,7 +68,7 @@ export function AdminLogin() {
           </div>
 
           <p className="text-xs text-white/50">
-            &copy; {new Date().getFullYear()} AI Homes. All rights reserved.
+            &copy; {new Date().getFullYear()} A1 Homes. All rights reserved.
           </p>
         </div>
       </div>
@@ -81,7 +81,7 @@ export function AdminLogin() {
               <Building2 size={24} />
             </div>
             <div>
-              <h1 className="font-serif text-2xl">AI Homes — Staff Portal</h1>
+              <h1 className="font-serif text-2xl">A1 Homes — Staff Portal</h1>
               <p className="mt-1 text-sm text-muted-foreground">
                 Sign in to access the administration dashboard.
               </p>
@@ -98,7 +98,7 @@ export function AdminLogin() {
                     id="email"
                     type="email"
                     autoComplete="email"
-                    placeholder="you@aihomes.com.au"
+                    placeholder="you@a1homes.com.au"
                     value={email}
                     onChange={(e) => setEmail(e.target.value)}
                     className="pl-9"
@@ -127,7 +127,7 @@ export function AdminLogin() {
               <div className="rounded-md border border-gold/40 bg-gold/10 p-3 text-xs text-muted-foreground">
                 <p className="font-semibold text-foreground">Demo credentials</p>
                 <p className="mt-1">
-                  Email: <span className="font-mono">admin@aihomes.com.au</span>
+                  Email: <span className="font-mono">admin@a1homes.com.au</span>
                 </p>
                 <p>
                   Password: <span className="font-mono">admin123</span>

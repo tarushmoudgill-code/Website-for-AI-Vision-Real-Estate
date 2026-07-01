@@ -104,7 +104,7 @@ function NavList({
     <nav className="flex flex-col gap-1 px-3 py-4">
       <div className="px-3 pb-2">
         <p className="font-serif text-lg leading-tight text-sidebar-foreground">
-          AI Homes
+          A1 Homes
         </p>
         <p className="text-[11px] uppercase tracking-wider text-gold">
           Admin Console
@@ -146,7 +146,7 @@ function BrandMark() {
         <Building2 size={18} />
       </span>
       <div className="leading-tight">
-        <p className="font-serif text-base text-sidebar-foreground">AI Homes</p>
+        <p className="font-serif text-base text-sidebar-foreground">A1 Homes</p>
         <p className="text-[10px] uppercase tracking-wider text-sidebar-foreground/60">
           Admin
         </p>

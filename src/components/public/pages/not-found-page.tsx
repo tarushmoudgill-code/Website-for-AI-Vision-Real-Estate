@@ -49,7 +49,7 @@ const QUICK_LINKS: QuickLink[] = [
   },
   {
     label: "Suburb Guides",
-    description: "Explore Sydney areas",
+    description: "Explore Melbourne areas",
     route: "suburbs",
     icon: <MapPin size={20} />,
   },
@@ -86,7 +86,7 @@ export function NotFoundPage() {
           <div className="relative mx-auto mb-8 aspect-[3/2] w-full max-w-md overflow-hidden rounded-2xl shadow-luxe">
             <Image
               src={HERO_IMG}
-              alt="A premium Sydney home"
+              alt="A premium Melbourne home"
               fill
               priority
               sizes="(max-width: 768px) 80vw, 400px"

@@ -73,7 +73,7 @@ export function AgentsPage() {
         <div className="absolute inset-0">
           <Image
             src={HERO_IMG}
-            alt="AI Homes agents"
+            alt="A1 Homes agents"
             fill
             priority
             sizes="100vw"
@@ -103,7 +103,7 @@ export function AgentsPage() {
       <section className="container-tight py-16 sm:py-24">
         <SectionHeading
           eyebrow="The Team"
-          title="Specialists in every corner of Sydney"
+          title="Specialists in every corner of Melbourne"
           description="Filter by specialisation or search by name, role or suburb to find the right agent for your move."
           align="left"
         />

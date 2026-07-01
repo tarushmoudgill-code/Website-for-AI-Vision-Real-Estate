@@ -36,7 +36,7 @@ const U = (id: string, w = 1200, h = 900) =>
   `https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=${w}&h=${h}&q=80`;
 
 const GALLERY: GalleryImage[] = [
-  { id: "1600210492486-724fe5c67fb0", src: U("1600210492486-724fe5c67fb0", 1200, 1500), caption: "Prestige Mosman living room", category: "Property Photography", span: true },
+  { id: "1600210492486-724fe5c67fb0", src: U("1600210492486-724fe5c67fb0", 1200, 1500), caption: "Prestige Toorak living room", category: "Property Photography", span: true },
   { id: "1600585154340-be6161a56a0c", src: U("1600585154340-be6161a56a0c"), caption: "Designer kitchen with island bench", category: "Property Photography" },
   { id: "1600566753086-00f18fb6b3ea", src: U("1600566753086-00f18fb6b3ea"), caption: "Sun-drenched dining space", category: "Property Photography" },
   { id: "1600607687939-ce8a6c25118c", src: U("1600607687939-ce8a6c25118c", 1200, 1500), caption: "Harbourfront master bedroom", category: "Property Photography", span: true },
@@ -52,8 +52,8 @@ const GALLERY: GalleryImage[] = [
   { id: "1564540583246-934409427776", src: U("1564540583246-934409427776"), caption: "Harbourside terrace", category: "Property Photography" },
 
   // Video tours
-  { id: "1512917774080-9991f1c4c750", src: U("1512917774080-9991f1c4c750"), caption: "Bondi Beach walk-through tour", category: "Video Tours", span: true },
-  { id: "1600596542815-ffad4c1539a9", src: U("1600596542815-ffad4c1539a9"), caption: "Mosman estate cinematic tour", category: "Video Tours" },
+  { id: "1512917774080-9991f1c4c750", src: U("1512917774080-9991f1c4c750"), caption: "Brighton walk-through tour", category: "Video Tours", span: true },
+  { id: "1600596542815-ffad4c1539a9", src: U("1600596542815-ffad4c1539a9"), caption: "Toorak estate cinematic tour", category: "Video Tours" },
 ];
 
 // Before & After pairs (each pair uses 2 unsplash IDs)
@@ -98,7 +98,7 @@ export function GalleryPage() {
         <div className="absolute inset-0">
           <Image
             src={HERO_IMG}
-            alt="AI Homes gallery"
+            alt="A1 Homes gallery"
             fill
             priority
             sizes="100vw"
@@ -187,7 +187,7 @@ export function GalleryPage() {
           <SectionHeading
             eyebrow="List with us"
             title="Your home, beautifully presented"
-            description="Every AI Homes campaign includes professional photography, videography and styling consultation. Let's make your property the next one in this gallery."
+            description="Every A1 Homes campaign includes professional photography, videography and styling consultation. Let's make your property the next one in this gallery."
             align="center"
             light
           />
@@ -338,7 +338,7 @@ function BeforeAfterSection() {
                 {pair.title}
               </p>
               <p className="mt-0.5 text-xs text-muted-foreground">
-                Styled by the AI Homes interiors team
+                Styled by the A1 Homes interiors team
               </p>
             </div>
           </Card>
@@ -401,7 +401,7 @@ function SocialSection() {
   return (
     <div className="mt-4">
       <SectionHeading
-        eyebrow="@aihomes"
+        eyebrow="@a1homes"
         title="Social Media"
         description="Follow our latest listings, styling tips and market updates on Instagram."
         align="left"
@@ -413,8 +413,8 @@ function SocialSection() {
               <Instagram size={20} />
             </span>
             <div>
-              <p className="font-semibold text-foreground">@aihomes</p>
-              <p className="text-xs text-muted-foreground">Premium Real Estate · Sydney</p>
+              <p className="font-semibold text-foreground">@a1homes</p>
+              <p className="text-xs text-muted-foreground">Premium Real Estate · Melbourne</p>
             </div>
           </div>
           <Button asChild variant="outline" className="h-10">
@@ -434,7 +434,7 @@ function SocialSection() {
             >
               <Image
                 src={U(id, 600, 600)}
-                alt={`AI Homes Instagram post ${i + 1}`}
+                alt={`A1 Homes Instagram post ${i + 1}`}
                 fill
                 sizes="(max-width: 768px) 33vw, 300px"
                 className="object-cover transition-transform duration-500 group-hover:scale-110"

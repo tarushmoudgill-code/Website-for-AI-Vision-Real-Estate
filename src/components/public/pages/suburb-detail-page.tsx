@@ -81,7 +81,7 @@ export function SuburbDetailPage({ id }: { id: string }) {
           </h1>
           <p className="max-w-md text-muted-foreground">
             This suburb guide may have been removed or the link is incorrect.
-            Browse all Sydney suburb guides instead.
+            Browse all Melbourne suburb guides instead.
           </p>
           <Button
             onClick={() => navigate("suburbs")}

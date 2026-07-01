@@ -62,7 +62,7 @@ export function SuburbsPage() {
         <div className="absolute inset-0">
           <Image
             src="https://images.unsplash.com/photo-1506973035872-a4ec16b8e8d9?auto=format&fit=crop&w=1920&h=900&q=80"
-            alt="Sydney suburbs aerial"
+            alt="Melbourne suburbs aerial"
             fill
             priority
             className="object-cover opacity-25"
@@ -75,10 +75,10 @@ export function SuburbsPage() {
               <span className="h-px w-6 bg-gold" /> Suburb Guides
             </div>
             <h1 className="font-serif text-4xl font-semibold leading-tight sm:text-5xl">
-              Sydney Suburb Guides
+              Melbourne Suburb Guides
             </h1>
             <p className="mt-4 max-w-2xl text-base text-primary-foreground/80">
-              Discover Sydney's most sought-after neighbourhoods. Explore median
+              Discover Melbourne's most sought-after neighbourhoods. Explore median
               prices, growth trends, lifestyle and amenities to find the right
               address for your next move.
             </p>
@@ -182,7 +182,7 @@ export function SuburbsPage() {
               <div className="relative min-h-48 bg-primary">
                 <Image
                   src="https://images.unsplash.com/photo-1486325212027-8081e485255e?auto=format&fit=crop&w=900&h=600&q=80"
-                  alt="Sydney neighbourhood"
+                  alt="Melbourne neighbourhood"
                   fill
                   sizes="(max-width: 768px) 100vw, 50vw"
                   className="object-cover"

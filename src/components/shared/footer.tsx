@@ -36,11 +36,11 @@ export function Footer() {
                 <Building2 size={18} />
               </span>
               <span className="font-serif text-lg font-bold text-white">
-                AI Homes
+                A1 Homes
               </span>
             </div>
             <p className="mt-4 text-sm leading-relaxed text-white/60">
-              Sydney's trusted premium real estate team. Buying, selling,
+              Melbourne's trusted premium real estate team. Buying, selling,
               renting and investing — backed by 15 years of record-setting
               results.
             </p>

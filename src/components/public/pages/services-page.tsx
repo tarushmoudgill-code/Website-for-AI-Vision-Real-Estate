@@ -54,7 +54,7 @@ export function ServicesPage() {
         <div className="absolute inset-0">
           <Image
             src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&w=1600&q=80"
-            alt="Sydney property handover with keys"
+            alt="Melbourne property handover with keys"
             fill
             priority
             sizes="100vw"
@@ -71,8 +71,8 @@ export function ServicesPage() {
           </h1>
           <p className="mx-auto mt-6 max-w-2xl text-base leading-relaxed text-white/80">
             From the first appraisal to settlement day, and everything in between —
-            AI Homes offers end-to-end premium real estate services tailored to
-            buyers, sellers, renters and investors across Sydney.
+            A1 Homes offers end-to-end premium real estate services tailored to
+            buyers, sellers, renters and investors across Melbourne.
           </p>
         </div>
       </section>

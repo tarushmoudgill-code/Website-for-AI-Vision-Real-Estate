@@ -22,9 +22,9 @@ const playfair = Playfair_Display({
 });
 
 export const metadata: Metadata = {
-  title: "AI Homes — Premium Real Estate | Buy, Sell, Rent & Invest",
+  title: "A1 Homes — Premium Real Estate | Buy, Sell, Rent & Invest",
   description:
-    "AI Homes is a premium real estate agency helping you buy, sell, rent, and invest with confidence. Explore curated property listings, suburb guides, and expert agents.",
+    "A1 Homes is a premium real estate agency helping you buy, sell, rent, and invest with confidence. Explore curated property listings, suburb guides, and expert agents.",
   keywords: [
     "real estate",
     "property for sale",
@@ -33,20 +33,20 @@ export const metadata: Metadata = {
     "rent property",
     "property management",
     "suburb guides",
-    "AI Homes",
+    "A1 Homes",
   ],
-  authors: [{ name: "AI Homes" }],
+  authors: [{ name: "A1 Homes" }],
   icons: { icon: "/logo.svg" },
   openGraph: {
-    title: "AI Homes — Premium Real Estate",
+    title: "A1 Homes — Premium Real Estate",
     description:
-      "Buy, sell, rent and invest with Australia's most trusted real estate team.",
-    siteName: "AI Homes",
+      "Buy, sell, rent and invest with Victoria's most trusted real estate team.",
+    siteName: "A1 Homes",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "AI Homes — Premium Real Estate",
+    title: "A1 Homes — Premium Real Estate",
     description: "Buy, sell, rent and invest with confidence.",
   },
 };

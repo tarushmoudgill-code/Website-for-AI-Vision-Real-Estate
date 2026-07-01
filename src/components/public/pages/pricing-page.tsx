@@ -204,7 +204,7 @@ export function PricingPage() {
       <section className="bg-cream">
         <div className="container-tight py-16 sm:py-20">
           <SectionHeading
-            eyebrow="Why AI Homes"
+            eyebrow="Why A1 Homes"
             title="Premium service, fair pricing"
             description="Our fees reflect the experience, marketing and negotiation expertise we bring to every transaction. Here's what sets our pricing apart."
             align="center"

@@ -71,7 +71,7 @@ interface FormState {
 
 const EMPTY: FormState = {
   name: "",
-  state: "NSW",
+  state: "VIC",
   postcode: "",
   description: "",
   medianPrice: "",
@@ -131,7 +131,7 @@ export function SuburbsAdmin() {
     setEditing(s);
     setForm({
       name: s.name || "",
-      state: s.state || "NSW",
+      state: s.state || "VIC",
       postcode: s.postcode || "",
       description: s.description || "",
       medianPrice: String(s.medianPrice ?? ""),

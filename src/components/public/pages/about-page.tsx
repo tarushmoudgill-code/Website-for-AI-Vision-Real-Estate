@@ -36,29 +36,29 @@ import { BUSINESS, STATS } from "@/lib/constants";
 import type { Agent } from "@/lib/types";
 
 const CERTIFICATIONS = [
-  "Licensed Real Estate Agent — NSW Fair Trading",
-  "REINSW Member (Real Estate Institute of NSW)",
+  "Licensed Real Estate Agent — Consumer Affairs Victoria",
+  "REIV Member (Real Estate Institute of Victoria)",
   "AMP Accredited Auctioneer",
   "CGS Certified Practising Valuer",
   "Trained in Auctioneering",
-  "NSW Trust Account Accredited",
+  "Victorian Trust Account Accredited",
 ];
 
 const SERVICE_AREAS = [
-  "Bondi", "Mosman", "Manly", "Surry Hills",
-  "Randwick", "Newtown", "Parramatta", "Lane Cove",
+  "Brighton", "Toorak", "Brighton", "South Yarra",
+  "Port Melbourne", "Fitzroy", "Southbank", "Kew",
 ];
 
 const COMMUNITY = [
   {
     icon: Heart,
     title: "Surf Lifesaving Sponsorship",
-    text: "Proud sponsors of Bondi and Manly Surf Lifesaving Clubs, supporting volunteer water safety along Sydney's coast.",
+    text: "Proud sponsors of Brighton and Brighton Lifesaving Clubs, supporting volunteer water safety along Melbourne's coast.",
   },
   {
     icon: Users,
     title: "Local Food Drives",
-    text: "Annual winter food drive supporting Foodbank NSW & ACT, with our team and clients donating hundreds of hampers each year.",
+    text: "Annual winter food drive supporting Foodbank Victoria, with our team and clients donating hundreds of hampers each year.",
   },
   {
     icon: ShieldCheck,
@@ -197,7 +197,7 @@ export function AboutPage() {
         <div className="absolute inset-0">
           <Image
             src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1600&q=80"
-            alt="Luxury Sydney home at dusk"
+            alt="Luxury Melbourne home at dusk"
             fill
             priority
             sizes="100vw"
@@ -208,13 +208,13 @@ export function AboutPage() {
         <div className="container-tight relative z-10 grid items-center gap-10 py-16 sm:py-24 lg:grid-cols-2">
           <div>
             <div className="mb-4 flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.2em] text-gold">
-              <span className="h-px w-6 bg-gold" /> About AI Homes
+              <span className="h-px w-6 bg-gold" /> About A1 Homes
             </div>
             <h1 className="font-serif text-4xl font-semibold leading-tight sm:text-5xl">
-              A boutique agency with a boutique approach to Sydney property.
+              A boutique agency with a boutique approach to Melbourne property.
             </h1>
             <p className="mt-6 max-w-xl text-base leading-relaxed text-white/80">
-              Founded in 2010 and headquartered in the heart of Sydney, AI Homes has
+              Founded in 2010 and headquartered in the heart of Melbourne, A1 Homes has
               grown from a single-agent boutique into one of the city&apos;s most
               trusted premium real estate teams. We&apos;ve helped more than 1,800
               families settle into their next chapter and sold over $2.4 billion in
@@ -232,7 +232,7 @@ export function AboutPage() {
           <div className="relative hidden aspect-[4/3] overflow-hidden rounded-xl shadow-luxe lg:block">
             <Image
               src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80"
-              alt="Modern Sydney residence"
+              alt="Modern Melbourne residence"
               fill
               sizes="(max-width: 1024px) 100vw, 50vw"
               className="object-cover"
@@ -365,7 +365,7 @@ export function AboutPage() {
           <div className="relative aspect-[4/3] overflow-hidden rounded-xl shadow-luxe">
             <Image
               src="https://images.unsplash.com/photo-1506973035872-a4ec16b8e8d9?auto=format&fit=crop&w=1200&q=80"
-              alt="Sydney harbour skyline"
+              alt="Melbourne harbour skyline"
               fill
               sizes="(max-width: 1024px) 100vw, 50vw"
               className="object-cover"
@@ -374,8 +374,8 @@ export function AboutPage() {
           <div>
             <SectionHeading
               eyebrow="Where We Work"
-              title="Deep local knowledge across Sydney"
-              description="From the eastern beaches to the inner west and northern suburbs, our team lives and breathes Sydney property. We know the streets, the schools, the buyers — and the right strategy for each pocket of the city."
+              title="Deep local knowledge across Melbourne"
+              description="From the eastern beaches to the inner west and northern suburbs, our team lives and breathes Melbourne property. We know the streets, the schools, the buyers — and the right strategy for each pocket of the city."
             />
             <div className="mt-6 flex flex-wrap gap-2">
               {SERVICE_AREAS.map((s) => (
@@ -384,7 +384,7 @@ export function AboutPage() {
                 </Badge>
               ))}
               <Badge variant="outline" className="rounded-full border-gold/40 text-gold">
-                + across Sydney metro
+                + across Melbourne metro
               </Badge>
             </div>
           </div>
@@ -397,7 +397,7 @@ export function AboutPage() {
           <SectionHeading
             eyebrow="Giving Back"
             title="Proudly part of our community"
-            description="Sydney has given us a lot. These are a few of the ways we try to give back."
+            description="Melbourne has given us a lot. These are a few of the ways we try to give back."
             align="center"
             light
           />

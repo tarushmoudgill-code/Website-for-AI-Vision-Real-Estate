@@ -163,7 +163,7 @@ export function FavoritesPage() {
             <SectionHeading
               eyebrow="Keep exploring"
               title="Looking for more?"
-              description="Browse the full AI Homes collection or talk to one of our buyer advocates about off-market opportunities."
+              description="Browse the full A1 Homes collection or talk to one of our buyer advocates about off-market opportunities."
             />
             <div className="mt-6 flex flex-wrap gap-3">
               <Button

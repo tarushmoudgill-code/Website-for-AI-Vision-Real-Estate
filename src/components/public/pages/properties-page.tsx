@@ -439,7 +439,7 @@ export function PropertiesPage() {
         <div className="absolute inset-0">
           <Image
             src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1920&h=900&q=80"
-            alt="Sydney harbourfront homes"
+            alt="Melbourne harbourfront homes"
             fill
             priority
             className="object-cover opacity-25"
@@ -455,7 +455,7 @@ export function PropertiesPage() {
               Find Your Next Home
             </h1>
             <p className="mt-4 max-w-xl text-base text-primary-foreground/80">
-              Browse our curated collection of premium Sydney residences,
+              Browse our curated collection of premium Melbourne residences,
               apartments and investment opportunities.
             </p>
 
@@ -694,7 +694,7 @@ function MapPlaceholder({
 
         {/* "Map" label */}
         <div className="absolute left-4 top-4 rounded-md bg-background/80 px-3 py-1.5 text-xs font-semibold uppercase tracking-wide text-muted-foreground backdrop-blur">
-          Sydney Metro · Map preview
+          Melbourne Metro · Map preview
         </div>
 
         {loading ? (
