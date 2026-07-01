@@ -332,12 +332,12 @@ export function HomePage() {
             </div>
 
             {/* Stylised interactive map */}
-            <div className="relative aspect-square overflow-hidden rounded-2xl bg-[oklch(0.92_0.02_155)] shadow-luxe sm:aspect-[4/3]">
+            <div className="relative aspect-square overflow-hidden rounded-2xl bg-[oklch(0.93_0.012_255)] shadow-luxe sm:aspect-[4/3]">
               <div
                 className="absolute inset-0 opacity-60"
                 style={{
                   backgroundImage:
-                    "linear-gradient(oklch(0.55 0.05 163 / 0.15) 1px, transparent 1px), linear-gradient(90deg, oklch(0.55 0.05 163 / 0.15) 1px, transparent 1px)",
+                    "linear-gradient(oklch(0.45 0.06 258 / 0.15) 1px, transparent 1px), linear-gradient(90deg, oklch(0.45 0.06 258 / 0.15) 1px, transparent 1px)",
                   backgroundSize: "40px 40px",
                 }}
               />
@@ -382,7 +382,7 @@ export function HomePage() {
       </section>
 
       {/* RECENT LISTINGS */}
-      <section className="bg-[oklch(0.18_0.015_165)] py-16 text-white sm:py-24">
+      <section className="bg-[oklch(0.16_0.04_258)] py-16 text-white sm:py-24">
         <div className="container-tight">
           <div className="flex flex-wrap items-end justify-between gap-4">
             <div className="max-w-2xl">

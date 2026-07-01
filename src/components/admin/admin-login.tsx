@@ -2,8 +2,9 @@
 
 import { useState, type FormEvent } from "react";
 import Link from "next/link";
+import Image from "next/image";
 import { toast } from "sonner";
-import { Building2, ArrowLeft, Lock, Mail, Loader2 } from "lucide-react";
+import { ArrowLeft, Lock, Mail, Loader2 } from "lucide-react";
 import { useRouter } from "@/store/router";
 import { useAuth } from "@/store/auth";
 import { Button } from "@/components/ui/button";
@@ -48,11 +49,9 @@ export function AdminLogin() {
         <div className="absolute inset-0 hero-overlay" />
         <div className="relative flex h-full flex-col justify-between p-12 text-white">
           <div className="flex items-center gap-3">
-            <span className="grid h-11 w-11 place-items-center rounded-lg bg-gold text-gold-foreground">
-              <Building2 size={22} />
-            </span>
+            <Image src="/logo.png" alt="A1 Vision Real Estate" width={44} height={44} className="h-11 w-auto shrink-0 object-contain" />
             <div>
-              <p className="font-serif text-xl leading-tight">A1 Vision Real Estate</p>
+              <p className="font-serif text-xl leading-tight text-white">A1 Vision Real Estate</p>
               <p className="text-xs text-white/70">Premium Real Estate</p>
             </div>
           </div>
@@ -77,8 +76,8 @@ export function AdminLogin() {
       <div className="flex items-center justify-center bg-cream p-6 sm:p-12">
         <Card className="w-full max-w-md border-none shadow-luxe">
           <CardHeader className="space-y-3 text-center">
-            <div className="mx-auto grid h-12 w-12 place-items-center rounded-xl bg-primary text-primary-foreground lg:hidden">
-              <Building2 size={24} />
+            <div className="mx-auto lg:hidden">
+              <Image src="/logo.png" alt="A1 Vision Real Estate" width={48} height={48} className="h-12 w-auto object-contain" />
             </div>
             <div>
               <h1 className="font-serif text-2xl">A1 Vision Real Estate — Staff Portal</h1>

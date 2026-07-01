@@ -1,6 +1,7 @@
 "use client";
 
-import { Building2, Phone, Mail, MapPin, Clock, Facebook, Instagram, Linkedin, Youtube, ArrowRight } from "lucide-react";
+import Image from "next/image";
+import { Phone, Mail, MapPin, Clock, Facebook, Instagram, Linkedin, Youtube, ArrowRight } from "lucide-react";
 import { useRouter } from "@/store/router";
 import { BUSINESS, SOCIAL, NAV_ITEMS } from "@/lib/constants";
 
@@ -26,15 +27,19 @@ export function Footer() {
   ];
 
   return (
-    <footer className="mt-auto bg-[oklch(0.18_0.015_165)] text-white/80">
+    <footer className="mt-auto bg-[oklch(0.16_0.04_258)] text-white/80">
       <div className="container-tight py-14">
         <div className="grid gap-10 md:grid-cols-2 lg:grid-cols-4">
           {/* Brand */}
           <div>
             <div className="flex items-center gap-2.5">
-              <span className="grid h-9 w-9 place-items-center rounded-md bg-gold text-gold-foreground">
-                <Building2 size={18} />
-              </span>
+              <Image
+                src="/logo.png"
+                alt="A1 Vision Real Estate logo"
+                width={40}
+                height={40}
+                className="h-10 w-auto shrink-0 object-contain"
+              />
               <span className="font-serif text-lg font-bold text-white">
                 A1 Vision Real Estate
               </span>

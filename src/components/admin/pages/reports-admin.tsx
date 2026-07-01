@@ -43,12 +43,12 @@ import {
 import { formatPrice, imageUrl } from "@/lib/format";
 
 const CHART_COLORS = [
-  "oklch(0.50 0.09 162)", // pine
-  "oklch(0.78 0.12 84)", // gold
+  "oklch(0.30 0.06 258)", // navy
+  "oklch(0.76 0.135 86)", // gold
   "oklch(0.62 0.10 40)", // terracotta
   "oklch(0.55 0.08 200)", // teal-blue
   "oklch(0.70 0.09 320)", // mauve
-  "oklch(0.45 0.05 160)", // dark green
+  "oklch(0.45 0.05 258)", // dark navy
 ];
 
 interface AgentLeader {

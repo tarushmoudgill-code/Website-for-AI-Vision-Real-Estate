@@ -1,8 +1,8 @@
 "use client";
 
 import { useState, type ReactNode } from "react";
+import Image from "next/image";
 import {
-  Building2,
   LayoutDashboard,
   Home,
   CalendarCheck,
@@ -142,9 +142,7 @@ function NavList({
 function BrandMark() {
   return (
     <div className="flex items-center gap-2.5">
-      <span className="grid h-9 w-9 place-items-center rounded-lg bg-gold text-gold-foreground">
-        <Building2 size={18} />
-      </span>
+      <Image src="/logo.png" alt="A1 Vision Real Estate" width={36} height={36} className="h-9 w-auto shrink-0 object-contain" />
       <div className="leading-tight">
         <p className="font-serif text-base text-sidebar-foreground">A1 Vision Real Estate</p>
         <p className="text-[10px] uppercase tracking-wider text-sidebar-foreground/60">

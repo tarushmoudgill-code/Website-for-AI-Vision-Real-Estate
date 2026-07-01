@@ -9,7 +9,6 @@ import {
   Heart,
   Sun,
   Moon,
-  Building2,
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import {
@@ -60,9 +59,14 @@ export function Navbar() {
           className="flex items-center gap-2.5"
           aria-label="A1 Vision Real Estate home"
         >
-          <span className="grid h-9 w-9 place-items-center rounded-md bg-primary text-primary-foreground">
-            <Building2 size={18} />
-          </span>
+          <Image
+            src="/logo.png"
+            alt="A1 Vision Real Estate logo"
+            width={44}
+            height={44}
+            className="h-10 w-auto shrink-0 object-contain"
+            priority
+          />
           <span className="flex flex-col leading-none">
             <span className="font-serif text-lg font-bold tracking-tight text-primary">
               A1 Vision Real Estate

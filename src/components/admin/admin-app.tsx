@@ -2,7 +2,8 @@
 
 import { useEffect, useMemo } from "react";
 import dynamic from "next/dynamic";
-import { Building2, ShieldAlert } from "lucide-react";
+import { ShieldAlert } from "lucide-react";
+import Image from "next/image";
 import { useRouter } from "@/store/router";
 import { useAuth, type AuthUser } from "@/store/auth";
 import { AdminLogin } from "@/components/admin/admin-login";
@@ -30,9 +31,7 @@ function Splash() {
   return (
     <div className="grid min-h-screen place-items-center bg-sidebar">
       <div className="flex flex-col items-center gap-4 text-sidebar-foreground">
-        <span className="grid h-14 w-14 animate-pulse place-items-center rounded-xl bg-gold text-gold-foreground">
-          <Building2 size={26} />
-        </span>
+        <Image src="/logo.png" alt="A1 Vision Real Estate" width={56} height={56} className="h-14 w-auto animate-pulse object-contain" />
         <div className="text-center">
           <p className="font-serif text-lg">A1 Vision Real Estate</p>
           <p className="text-xs text-sidebar-foreground/70">Loading staff portal…</p>

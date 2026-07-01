@@ -36,7 +36,7 @@ export const metadata: Metadata = {
     "A1 Vision Real Estate",
   ],
   authors: [{ name: "A1 Vision Real Estate" }],
-  icons: { icon: "/logo.svg" },
+  icons: { icon: "/logo.png", apple: "/logo.png" },
   openGraph: {
     title: "A1 Vision Real Estate — Premium Real Estate",
     description:
