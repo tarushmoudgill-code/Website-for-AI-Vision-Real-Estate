@@ -1,4 +1,4 @@
-// A1 Homes — Premium Real Estate schema
+// A1 Vision Real Estate — Premium Real Estate schema
 // SQLite datasource (dev). Enums/list primitives unsupported in SQLite,
 // so status/type fields use String with Zod validation at the API layer.
 
@@ -228,10 +228,10 @@ model AuditLog {
 
 model SiteSettings {
   id              String   @id @default("singleton")
-  businessName    String   @default("A1 Homes")
+  businessName    String   @default("A1 Vision Real Estate")
   tagline         String   @default("Premium Real Estate")
   phone           String   @default("+61 3 9000 0000")
-  email           String   @default("hello@a1homes.com.au")
+  email           String   @default("hello@a1vision.com.au")
   address         String   @default("Level 8, 120 Collins Street, Melbourne VIC 3000")
   hours           String   @default("Mon–Fri 8:30am–6pm · Sat 9am–4pm")
   heroTitle       String   @default("Find a place you'll love to call home")

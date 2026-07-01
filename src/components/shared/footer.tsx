@@ -36,7 +36,7 @@ export function Footer() {
                 <Building2 size={18} />
               </span>
               <span className="font-serif text-lg font-bold text-white">
-                A1 Homes
+                A1 Vision Real Estate
               </span>
             </div>
             <p className="mt-4 text-sm leading-relaxed text-white/60">

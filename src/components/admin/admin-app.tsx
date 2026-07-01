@@ -34,7 +34,7 @@ function Splash() {
           <Building2 size={26} />
         </span>
         <div className="text-center">
-          <p className="font-serif text-lg">A1 Homes</p>
+          <p className="font-serif text-lg">A1 Vision Real Estate</p>
           <p className="text-xs text-sidebar-foreground/70">Loading staff portal…</p>
         </div>
       </div>

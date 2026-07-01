@@ -98,7 +98,7 @@ export function GalleryPage() {
         <div className="absolute inset-0">
           <Image
             src={HERO_IMG}
-            alt="A1 Homes gallery"
+            alt="A1 Vision Real Estate gallery"
             fill
             priority
             sizes="100vw"
@@ -187,7 +187,7 @@ export function GalleryPage() {
           <SectionHeading
             eyebrow="List with us"
             title="Your home, beautifully presented"
-            description="Every A1 Homes campaign includes professional photography, videography and styling consultation. Let's make your property the next one in this gallery."
+            description="Every A1 Vision Real Estate campaign includes professional photography, videography and styling consultation. Let's make your property the next one in this gallery."
             align="center"
             light
           />
@@ -338,7 +338,7 @@ function BeforeAfterSection() {
                 {pair.title}
               </p>
               <p className="mt-0.5 text-xs text-muted-foreground">
-                Styled by the A1 Homes interiors team
+                Styled by the A1 Vision Real Estate interiors team
               </p>
             </div>
           </Card>
@@ -401,7 +401,7 @@ function SocialSection() {
   return (
     <div className="mt-4">
       <SectionHeading
-        eyebrow="@a1homes"
+        eyebrow="@a1visionrealestate"
         title="Social Media"
         description="Follow our latest listings, styling tips and market updates on Instagram."
         align="left"
@@ -413,7 +413,7 @@ function SocialSection() {
               <Instagram size={20} />
             </span>
             <div>
-              <p className="font-semibold text-foreground">@a1homes</p>
+              <p className="font-semibold text-foreground">@a1visionrealestate</p>
               <p className="text-xs text-muted-foreground">Premium Real Estate · Melbourne</p>
             </div>
           </div>
@@ -434,7 +434,7 @@ function SocialSection() {
             >
               <Image
                 src={U(id, 600, 600)}
-                alt={`A1 Homes Instagram post ${i + 1}`}
+                alt={`A1 Vision Real Estate Instagram post ${i + 1}`}
                 fill
                 sizes="(max-width: 768px) 33vw, 300px"
                 className="object-cover transition-transform duration-500 group-hover:scale-110"

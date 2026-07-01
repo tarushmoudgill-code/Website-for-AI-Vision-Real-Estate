@@ -74,7 +74,7 @@ export function AgentsPage() {
         <div className="absolute inset-0">
           <Image
             src={HERO_IMG}
-            alt="A1 Homes agents"
+            alt="A1 Vision Real Estate agents"
             fill
             priority
             sizes="100vw"

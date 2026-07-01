@@ -89,7 +89,7 @@ export function BlogPage() {
         <div className="absolute inset-0">
           <Image
             src={HERO_IMG}
-            alt="A1 Homes blog"
+            alt="A1 Vision Real Estate blog"
             fill
             priority
             sizes="100vw"
@@ -163,7 +163,7 @@ export function BlogPage() {
                       <div className="mt-5 flex items-center justify-between">
                         <div className="flex items-center gap-2 text-xs text-muted-foreground">
                           <span className="font-medium text-foreground">
-                            {featured.author?.name || "A1 Homes"}
+                            {featured.author?.name || "A1 Vision Real Estate"}
                           </span>
                           <span>·</span>
                           <span>{formatDate(featured.publishedAt)}</span>
@@ -305,7 +305,7 @@ export function BlogPage() {
                   Thinking of selling?
                 </h3>
                 <p className="mt-1 text-sm text-white/75">
-                  Get a free, no-obligation appraisal from a local A1 Homes
+                  Get a free, no-obligation appraisal from a local A1 Vision Real Estate
                   expert. Know exactly what your home is worth.
                 </p>
                 <Button
@@ -353,7 +353,7 @@ function PostCard({ post, onOpen }: { post: BlogPost; onOpen: () => void }) {
         </p>
         <div className="mt-4 flex items-center justify-between border-t border-border pt-3 text-xs text-muted-foreground">
           <span className="font-medium text-foreground/80">
-            {post.author?.name || "A1 Homes"}
+            {post.author?.name || "A1 Vision Real Estate"}
           </span>
           <span>{formatDate(post.publishedAt)}</span>
         </div>

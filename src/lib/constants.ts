@@ -1,10 +1,10 @@
-// Central constants & static content for A1 Homes
+// Central constants & static content for A1 Vision Real Estate
 
 export const BUSINESS = {
-  name: "A1 Homes",
+  name: "A1 Vision Real Estate",
   tagline: "Premium Real Estate",
   phone: "+61 3 9000 0000",
-  email: "hello@a1homes.com.au",
+  email: "hello@a1vision.com.au",
   address: "Level 8, 120 Collins Street, Melbourne VIC 3000",
   hours: "Mon–Fri 8:30am–6pm · Sat 9am–4pm",
   abn: "12 345 678 901",
@@ -28,10 +28,10 @@ export const BUSINESS = {
 };
 
 export const SOCIAL = {
-  facebook: "https://facebook.com/a1homes",
-  instagram: "https://instagram.com/a1homes",
-  linkedin: "https://linkedin.com/company/a1homes",
-  youtube: "https://youtube.com/@a1homes",
+  facebook: "https://facebook.com/a1visionrealestate",
+  instagram: "https://instagram.com/a1visionrealestate",
+  linkedin: "https://linkedin.com/company/a1visionrealestate",
+  youtube: "https://youtube.com/@a1visionrealestate",
 };
 
 export const PROPERTY_TYPES = [

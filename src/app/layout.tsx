@@ -22,9 +22,9 @@ const playfair = Playfair_Display({
 });
 
 export const metadata: Metadata = {
-  title: "A1 Homes — Premium Real Estate | Buy, Sell, Rent & Invest",
+  title: "A1 Vision Real Estate — Premium Real Estate | Buy, Sell, Rent & Invest",
   description:
-    "A1 Homes is a premium real estate agency helping you buy, sell, rent, and invest with confidence. Explore curated property listings, suburb guides, and expert agents.",
+    "A1 Vision Real Estate is a premium real estate agency helping you buy, sell, rent, and invest with confidence. Explore curated property listings, suburb guides, and expert agents.",
   keywords: [
     "real estate",
     "property for sale",
@@ -33,20 +33,20 @@ export const metadata: Metadata = {
     "rent property",
     "property management",
     "suburb guides",
-    "A1 Homes",
+    "A1 Vision Real Estate",
   ],
-  authors: [{ name: "A1 Homes" }],
+  authors: [{ name: "A1 Vision Real Estate" }],
   icons: { icon: "/logo.svg" },
   openGraph: {
-    title: "A1 Homes — Premium Real Estate",
+    title: "A1 Vision Real Estate — Premium Real Estate",
     description:
       "Buy, sell, rent and invest with Victoria's most trusted real estate team.",
-    siteName: "A1 Homes",
+    siteName: "A1 Vision Real Estate",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "A1 Homes — Premium Real Estate",
+    title: "A1 Vision Real Estate — Premium Real Estate",
     description: "Buy, sell, rent and invest with confidence.",
   },
 };

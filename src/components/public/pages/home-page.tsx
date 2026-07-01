@@ -513,7 +513,7 @@ export function HomePage() {
           <SectionHeading
             align="center"
             eyebrow="Stay connected"
-            title="Follow A1 Homes"
+            title="Follow A1 Vision Real Estate"
             description="Market insights, new listings and behind-the-scenes — join our community."
           />
           <div className="flex gap-3">

@@ -12,7 +12,7 @@ export function LiveChat() {
   const [messages, setMessages] = useState<Msg[]>([
     {
       from: "bot",
-      text: "Hi! I'm the A1 Homes virtual assistant. How can I help you today? Ask about a property, book an inspection, or request a free appraisal.",
+      text: "Hi! I'm the A1 Vision Real Estate virtual assistant. How can I help you today? Ask about a property, book an inspection, or request a free appraisal.",
     },
   ]);
   const [input, setInput] = useState("");
@@ -50,7 +50,7 @@ export function LiveChat() {
         body: JSON.stringify({
           type: "GENERAL",
           name: "Live Chat",
-          email: "chat@a1homes.com.au",
+          email: "chat@a1vision.com.au",
           phone: "",
           message: text,
         }),
@@ -85,7 +85,7 @@ export function LiveChat() {
               A
             </span>
             <div>
-              <p className="text-sm font-semibold">A1 Homes Assistant</p>
+              <p className="text-sm font-semibold">A1 Vision Real Estate Assistant</p>
               <p className="text-xs text-primary-foreground/70">
                 Typically replies instantly
               </p>

@@ -71,7 +71,7 @@ export function ServicesPage() {
           </h1>
           <p className="mx-auto mt-6 max-w-2xl text-base leading-relaxed text-white/80">
             From the first appraisal to settlement day, and everything in between —
-            A1 Homes offers end-to-end premium real estate services tailored to
+            A1 Vision Real Estate offers end-to-end premium real estate services tailored to
             buyers, sellers, renters and investors across Melbourne.
           </p>
         </div>

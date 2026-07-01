@@ -48,7 +48,7 @@ export async function runSeed() {
   const adminPass = await hashPassword("admin123");
   const admin = await db.user.create({
     data: {
-      email: "admin@a1homes.com.au",
+      email: "admin@a1vision.com.au",
       passwordHash: adminPass,
       name: "Ravi Kumar",
       role: "ADMIN",
@@ -75,12 +75,12 @@ export async function runSeed() {
   // Agents — leadership/senior roles use "Ravi Kumar", non-leadership use "Tarush Moudgill".
   // A unique `key` is used for the internal lookup map (names are not unique).
   const agentsData = [
-    { key: "ravi-principal", name: "Ravi Kumar", title: "Principal & Senior Sales Agent", bio: "With over 18 years in Melbourne real estate, Ravi has negotiated more than $1.2B in sales. Known for his strategic approach and unwavering integrity, he leads our sales team and specialises in prestige homes across the inner-east.", photo: "", email: "ravi@a1homes.com.au", phone: "+61 411 001 001", specialisations: "Prestige Sales,Auction,Investment", suburbs: "Toorak,Kew,Brighton", yearsExperience: 18, soldCount: 312, totalSalesValue: 1240000000, rating: 4.9, languages: "English,Mandarin" },
-    { key: "ravi-senior", name: "Ravi Kumar", title: "Senior Sales Agent", bio: "Ravi brings sharp market intelligence and bilingual fluency to every campaign. He's a top performer across the inner-south with a reputation for record-setting apartment sales.", photo: "", email: "ravi.senior@a1homes.com.au", phone: "+61 411 001 002", specialisations: "Apartment Sales,First Home Buyers,Off-Market", suburbs: "South Yarra,Port Melbourne,Southbank", yearsExperience: 11, soldCount: 204, totalSalesValue: 480000000, rating: 5.0, languages: "English,Mandarin,Cantonese" },
-    { key: "tarush-buyer", name: "Tarush Moudgill", title: "Buyer's Advocate", bio: "Tarush acts exclusively for buyers, sourcing off-market opportunities and negotiating hard. Investors and first-home buyers trust his data-driven approach.", photo: "", email: "tarush@a1homes.com.au", phone: "+61 411 001 003", specialisations: "Buyer Advocacy,Investment,Off-Market", suburbs: "Fitzroy,Carlton,Southbank", yearsExperience: 9, soldCount: 156, totalSalesValue: 290000000, rating: 4.9, languages: "English,French" },
-    { key: "tarush-pm", name: "Tarush Moudgill", title: "Property Manager", bio: "Tarush leads our property management division, looking after a portfolio of 320+ rentals. Landlords value his proactive communication and meticulous inspections.", photo: "", email: "tarush.pm@a1homes.com.au", phone: "+61 411 001 004", specialisations: "Property Management,Leasing,Routine Inspections", suburbs: "Port Melbourne,Southbank,Kew", yearsExperience: 12, soldCount: 0, totalSalesValue: 0, rating: 4.8, languages: "English,Hindi,Punjabi" },
-    { key: "tarush-auction", name: "Tarush Moudgill", title: "Sales Agent & Auctioneer", bio: "Tarush is a licensed auctioneer and sales agent who thrives under pressure. His auction campaigns consistently achieve results above reserve.", photo: "", email: "tarush.auction@a1homes.com.au", phone: "+61 411 001 005", specialisations: "Auction,Sales,Prestige", suburbs: "Toorak,Brighton,South Yarra", yearsExperience: 14, soldCount: 248, totalSalesValue: 760000000, rating: 4.9, languages: "English,Cantonese" },
-    { key: "tarush-sales", name: "Tarush Moudgill", title: "Sales Agent", bio: "Tarush combines a background in interior design with real estate, helping vendors present their homes for maximum impact. He's a favourite across the inner-north.", photo: "", email: "tarush.sales@a1homes.com.au", phone: "+61 411 001 006", specialisations: "Sales,Styling,First Home Buyers", suburbs: "Fitzroy,Carlton,South Yarra", yearsExperience: 7, soldCount: 118, totalSalesValue: 210000000, rating: 4.9, languages: "English" },
+    { key: "ravi-principal", name: "Ravi Kumar", title: "Principal & Senior Sales Agent", bio: "With over 18 years in Melbourne real estate, Ravi has negotiated more than $1.2B in sales. Known for his strategic approach and unwavering integrity, he leads our sales team and specialises in prestige homes across the inner-east.", photo: "", email: "ravi@a1vision.com.au", phone: "+61 411 001 001", specialisations: "Prestige Sales,Auction,Investment", suburbs: "Toorak,Kew,Brighton", yearsExperience: 18, soldCount: 312, totalSalesValue: 1240000000, rating: 4.9, languages: "English,Mandarin" },
+    { key: "ravi-senior", name: "Ravi Kumar", title: "Senior Sales Agent", bio: "Ravi brings sharp market intelligence and bilingual fluency to every campaign. He's a top performer across the inner-south with a reputation for record-setting apartment sales.", photo: "", email: "ravi.senior@a1vision.com.au", phone: "+61 411 001 002", specialisations: "Apartment Sales,First Home Buyers,Off-Market", suburbs: "South Yarra,Port Melbourne,Southbank", yearsExperience: 11, soldCount: 204, totalSalesValue: 480000000, rating: 5.0, languages: "English,Mandarin,Cantonese" },
+    { key: "tarush-buyer", name: "Tarush Moudgill", title: "Buyer's Advocate", bio: "Tarush acts exclusively for buyers, sourcing off-market opportunities and negotiating hard. Investors and first-home buyers trust his data-driven approach.", photo: "", email: "tarush@a1vision.com.au", phone: "+61 411 001 003", specialisations: "Buyer Advocacy,Investment,Off-Market", suburbs: "Fitzroy,Carlton,Southbank", yearsExperience: 9, soldCount: 156, totalSalesValue: 290000000, rating: 4.9, languages: "English,French" },
+    { key: "tarush-pm", name: "Tarush Moudgill", title: "Property Manager", bio: "Tarush leads our property management division, looking after a portfolio of 320+ rentals. Landlords value his proactive communication and meticulous inspections.", photo: "", email: "tarush.pm@a1vision.com.au", phone: "+61 411 001 004", specialisations: "Property Management,Leasing,Routine Inspections", suburbs: "Port Melbourne,Southbank,Kew", yearsExperience: 12, soldCount: 0, totalSalesValue: 0, rating: 4.8, languages: "English,Hindi,Punjabi" },
+    { key: "tarush-auction", name: "Tarush Moudgill", title: "Sales Agent & Auctioneer", bio: "Tarush is a licensed auctioneer and sales agent who thrives under pressure. His auction campaigns consistently achieve results above reserve.", photo: "", email: "tarush.auction@a1vision.com.au", phone: "+61 411 001 005", specialisations: "Auction,Sales,Prestige", suburbs: "Toorak,Brighton,South Yarra", yearsExperience: 14, soldCount: 248, totalSalesValue: 760000000, rating: 4.9, languages: "English,Cantonese" },
+    { key: "tarush-sales", name: "Tarush Moudgill", title: "Sales Agent", bio: "Tarush combines a background in interior design with real estate, helping vendors present their homes for maximum impact. He's a favourite across the inner-north.", photo: "", email: "tarush.sales@a1vision.com.au", phone: "+61 411 001 006", specialisations: "Sales,Styling,First Home Buyers", suburbs: "Fitzroy,Carlton,South Yarra", yearsExperience: 7, soldCount: 118, totalSalesValue: 210000000, rating: 4.9, languages: "English" },
   ];
   const agents = await Promise.all(
     agentsData.map(({ key, ...rest }) => db.agent.create({ data: rest }))
@@ -186,7 +186,7 @@ export async function runSeed() {
     { title: "First Home Buyer's Guide to Grants and Exemptions", excerpt: "Navigating the First Home Owner Grant and stamp duty concessions can save you thousands. Here's what you need to know.", category: "First Home Buyers", tags: "first-home,grants,guide", content: "# First Home Buyer Grants Explained\n\nBuying your first home is exciting — and the Victorian government offers real financial help.\n\n## First Home Owner Grant (FHOG)\n\nEligible first buyers of new homes up to $750,000 can receive a $10,000 grant.\n\n## Stamp Duty Exemptions\n\n- **Under $600,000**: full exemption\n- **$600k–$750k**: concessional rate\n\n## How We Help\n\nOur first-home buyer specialists guide you through eligibility, pre-approval and the purchase itself — at no cost to eligible buyers.\n\nSpeak to our team to check your eligibility today.", image: HOUSE_IMG[5] },
     { title: "The Investor's Playbook: Yield vs Growth", excerpt: "Should you chase high rental yield or capital growth? The answer depends on your strategy and timeline.", category: "Investing", tags: "investing,yield,growth", content: "# Yield vs Growth: An Investor's Dilemma\n\nEvery investor faces the same trade-off: cash flow now or wealth later?\n\n## High-Yield Strategy\n\nBest for investors who need income to service debt. Look to Southbank and the inner-north where gross yields exceed 4.5%.\n\n## Capital Growth Strategy\n\nBest for long-term wealth building. Melbourne's prestige and bayside markets have historically delivered 7–10% annual growth.\n\n## The Balanced Approach\n\nMost successful portfolios blend both. Our advisory team models scenarios tailored to your goals.", image: HOUSE_IMG[8] },
     { title: "Auction Day: A Step-by-Step Guide for Vendors", excerpt: "What actually happens on auction day, and how to set yourself up for a result above reserve.", category: "Auctions", tags: "auction,selling", content: "# Your Auction Day Playbook\n\nAuction day is the climax of your sales campaign. Here's exactly what to expect.\n\n## Before the Auction\n\n- Finalise your reserve with your agent based on feedback.\n- Register all bidders.\n- Have your conveyancer on standby.\n\n## On the Day\n\nThe auctioneer opens, calls for bids, and builds momentum. If bidding stalls, the property may be passed in — but that's when negotiation begins.\n\n## After the Hammer\n\nIf sold, contracts are exchanged on the spot with a 10% deposit. If passed in, your agent negotiates with the top bidder immediately.\n\nOur auctioneers are among Melbourne's most experienced.", image: HOUSE_IMG[0] },
-    { title: "Why Property Management Matters for Investors", excerpt: "A great property manager protects your asset, keeps tenants happy, and maximises your returns.", category: "Property Management", tags: "rental,investing,management", content: "# The Value of Professional Property Management\n\nSelf-managing might save a fee, but it costs investors far more in lost rent, void periods and compliance risk.\n\n## What a Great Manager Does\n\n- Screens tenants thoroughly to reduce arrears and damage.\n- Conducts routine inspections and documents condition.\n- Coordinates maintenance with vetted, cost-effective trades.\n- Provides monthly statements and end-of-year tax summaries.\n\n## The A1 Homes Difference\n\nOur managers treat your property like their own. With 320+ properties under management, our arrears rate is below 1%.", image: HOUSE_IMG[11] },
+    { title: "Why Property Management Matters for Investors", excerpt: "A great property manager protects your asset, keeps tenants happy, and maximises your returns.", category: "Property Management", tags: "rental,investing,management", content: "# The Value of Professional Property Management\n\nSelf-managing might save a fee, but it costs investors far more in lost rent, void periods and compliance risk.\n\n## What a Great Manager Does\n\n- Screens tenants thoroughly to reduce arrears and damage.\n- Conducts routine inspections and documents condition.\n- Coordinates maintenance with vetted, cost-effective trades.\n- Provides monthly statements and end-of-year tax summaries.\n\n## The A1 Vision Real Estate Difference\n\nOur managers treat your property like their own. With 320+ properties under management, our arrears rate is below 1%.", image: HOUSE_IMG[11] },
   ];
   for (const p of posts) {
     await db.blogPost.create({
@@ -208,7 +208,7 @@ export async function runSeed() {
   // Testimonials
   const testimonials = [
     { name: "Tarush Moudgill", location: "Toorak", rating: 5, serviceType: "Sale", message: "Ravi and the team sold our home $300k above reserve. Their campaign strategy was flawless and communication exceptional. We couldn't be happier." },
-    { name: "Tarush Moudgill", location: "Carlton", rating: 5, serviceType: "Purchase", message: "As a first-home buyer I was nervous, but Tarush guided me through every step. Found me a home I love within budget. Highly recommend A1 Homes." },
+    { name: "Tarush Moudgill", location: "Carlton", rating: 5, serviceType: "Purchase", message: "As a first-home buyer I was nervous, but Tarush guided me through every step. Found me a home I love within budget. Highly recommend A1 Vision Real Estate." },
     { name: "Tarush Moudgill", location: "Brighton", rating: 5, serviceType: "Sale", message: "Ravi's market knowledge is unmatched. He positioned my apartment perfectly and we had three offers within the first week. Sold for above asking." },
     { name: "Tarush Moudgill", location: "Southbank", rating: 4, serviceType: "Investment", message: "Tarush helped me build a three-property portfolio in two years. His data-driven approach gave me confidence in every decision." },
     { name: "Tarush Moudgill", location: "Port Melbourne", rating: 5, serviceType: "Property Management", message: "Tarush manages my investment property beautifully. Always proactive, great communication, and my property has never been vacant for long." },
@@ -247,10 +247,10 @@ export async function runSeed() {
   await db.siteSettings.create({
     data: {
       id: "singleton",
-      businessName: "A1 Homes",
+      businessName: "A1 Vision Real Estate",
       tagline: "Premium Real Estate",
       phone: "+61 3 9000 0000",
-      email: "hello@a1homes.com.au",
+      email: "hello@a1vision.com.au",
       address: "Level 8, 120 Collins Street, Melbourne VIC 3000",
       hours: "Mon–Fri 8:30am–6pm · Sat 9am–4pm",
       heroTitle: "Find a place you'll love to call home",
@@ -268,8 +268,8 @@ export async function runSeed() {
 }
 
 const SOCIAL_LINK = {
-  facebook: "https://facebook.com/a1homes",
-  instagram: "https://instagram.com/a1homes",
-  linkedin: "https://linkedin.com/company/a1homes",
-  youtube: "https://youtube.com/@a1homes",
+  facebook: "https://facebook.com/a1visionrealestate",
+  instagram: "https://instagram.com/a1visionrealestate",
+  linkedin: "https://linkedin.com/company/a1visionrealestate",
+  youtube: "https://youtube.com/@a1visionrealestate",
 };

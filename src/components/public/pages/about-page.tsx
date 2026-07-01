@@ -208,13 +208,13 @@ export function AboutPage() {
         <div className="container-tight relative z-10 grid items-center gap-10 py-16 sm:py-24 lg:grid-cols-2">
           <div>
             <div className="mb-4 flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.2em] text-gold">
-              <span className="h-px w-6 bg-gold" /> About A1 Homes
+              <span className="h-px w-6 bg-gold" /> About A1 Vision Real Estate
             </div>
             <h1 className="font-serif text-4xl font-semibold leading-tight sm:text-5xl">
               A boutique agency with a boutique approach to Melbourne property.
             </h1>
             <p className="mt-6 max-w-xl text-base leading-relaxed text-white/80">
-              Founded in 2010 and headquartered in the heart of Melbourne, A1 Homes has
+              Founded in 2010 and headquartered in the heart of Melbourne, A1 Vision Real Estate has
               grown from a single-agent boutique into one of the city&apos;s most
               trusted premium real estate teams. We&apos;ve helped more than 1,800
               families settle into their next chapter and sold over $2.4 billion in
