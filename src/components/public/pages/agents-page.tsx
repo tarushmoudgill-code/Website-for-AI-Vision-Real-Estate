@@ -17,6 +17,7 @@ import {
   SelectValue,
 } from "@/components/ui/select";
 import { SectionHeading } from "@/components/shared/section-heading";
+import { AgentPhoto } from "@/components/shared/agent-photo";
 import { StarRating } from "@/components/shared/star-rating";
 import type { Agent } from "@/lib/types";
 
@@ -192,12 +193,11 @@ function AgentCard({ agent, onOpen }: { agent: Agent; onOpen: () => void }) {
       className="group flex flex-col overflow-hidden p-0 transition-all duration-300 hover:-translate-y-1 hover:shadow-luxe"
     >
       <div className="relative aspect-square overflow-hidden bg-muted">
-        <Image
+        <AgentPhoto
           src={agent.photo}
-          alt={agent.name}
-          fill
+          name={agent.name}
+          className="transition-transform duration-500 group-hover:scale-105"
           sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
-          className="object-cover transition-transform duration-500 group-hover:scale-105"
         />
         <div className="absolute left-3 top-3 flex flex-wrap gap-1.5">
           {agent.specialisations?.slice(0, 2).map((s) => (

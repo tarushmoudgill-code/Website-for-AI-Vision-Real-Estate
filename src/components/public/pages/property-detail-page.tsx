@@ -60,6 +60,7 @@ import {
   BreadcrumbSeparator,
 } from "@/components/ui/breadcrumb";
 import { PropertyCard } from "@/components/shared/property-card";
+import { AgentPhoto } from "@/components/shared/agent-photo";
 import { useRouter } from "@/store/router";
 import { useFavorites } from "@/store/favorites";
 import { listingBadge } from "@/lib/format";
@@ -628,12 +629,10 @@ function AgentCard({ property }: { property: Property }) {
     <Card className="p-5">
       <div className="flex items-center gap-4">
         <div className="relative h-16 w-16 shrink-0 overflow-hidden rounded-full border border-border">
-          <Image
+          <AgentPhoto
             src={agent.photo}
-            alt={agent.name}
-            fill
+            name={agent.name}
             sizes="64px"
-            className="object-cover"
           />
         </div>
         <div className="min-w-0">

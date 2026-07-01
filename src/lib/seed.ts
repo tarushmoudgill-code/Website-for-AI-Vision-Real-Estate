@@ -26,15 +26,6 @@ const HOUSE_IMG = [
   "1484154218962-a197022b58a8",
 ];
 
-const AGENT_PHOTOS = [
-  "1573496359142-b8d87734a5a2",
-  "1580489944761-15a19d654956",
-  "1500648767791-00dcc994a43e",
-  "1438761681033-6461ffad8d80",
-  "1494790108377-be9c29b29330",
-  "1472099645785-5658abf4ff4e",
-];
-
 export async function runSeed() {
   // Wipe (order matters for FKs)
   await Promise.all([
@@ -61,7 +52,7 @@ export async function runSeed() {
       passwordHash: adminPass,
       name: "Ravi Kumar",
       role: "ADMIN",
-      avatar: U(AGENT_PHOTOS[0], 400, 400),
+      avatar: "",
     },
   });
 
@@ -84,12 +75,12 @@ export async function runSeed() {
   // Agents — leadership/senior roles use "Ravi Kumar", non-leadership use "Tarush Moudgill".
   // A unique `key` is used for the internal lookup map (names are not unique).
   const agentsData = [
-    { key: "ravi-principal", name: "Ravi Kumar", title: "Principal & Senior Sales Agent", bio: "With over 18 years in Melbourne real estate, Ravi has negotiated more than $1.2B in sales. Known for his strategic approach and unwavering integrity, he leads our sales team and specialises in prestige homes across the inner-east.", photo: U(AGENT_PHOTOS[4], 600, 600), email: "ravi@a1homes.com.au", phone: "+61 411 001 001", specialisations: "Prestige Sales,Auction,Investment", suburbs: "Toorak,Kew,Brighton", yearsExperience: 18, soldCount: 312, totalSalesValue: 1240000000, rating: 4.9, languages: "English,Mandarin" },
-    { key: "ravi-senior", name: "Ravi Kumar", title: "Senior Sales Agent", bio: "Ravi brings sharp market intelligence and bilingual fluency to every campaign. He's a top performer across the inner-south with a reputation for record-setting apartment sales.", photo: U(AGENT_PHOTOS[3], 600, 600), email: "ravi.senior@a1homes.com.au", phone: "+61 411 001 002", specialisations: "Apartment Sales,First Home Buyers,Off-Market", suburbs: "South Yarra,Port Melbourne,Southbank", yearsExperience: 11, soldCount: 204, totalSalesValue: 480000000, rating: 5.0, languages: "English,Mandarin,Cantonese" },
-    { key: "tarush-buyer", name: "Tarush Moudgill", title: "Buyer's Advocate", bio: "Tarush acts exclusively for buyers, sourcing off-market opportunities and negotiating hard. Investors and first-home buyers trust his data-driven approach.", photo: U(AGENT_PHOTOS[1], 600, 600), email: "tarush@a1homes.com.au", phone: "+61 411 001 003", specialisations: "Buyer Advocacy,Investment,Off-Market", suburbs: "Fitzroy,Carlton,Southbank", yearsExperience: 9, soldCount: 156, totalSalesValue: 290000000, rating: 4.9, languages: "English,French" },
-    { key: "tarush-pm", name: "Tarush Moudgill", title: "Property Manager", bio: "Tarush leads our property management division, looking after a portfolio of 320+ rentals. Landlords value his proactive communication and meticulous inspections.", photo: U(AGENT_PHOTOS[2], 600, 600), email: "tarush.pm@a1homes.com.au", phone: "+61 411 001 004", specialisations: "Property Management,Leasing,Routine Inspections", suburbs: "Port Melbourne,Southbank,Kew", yearsExperience: 12, soldCount: 0, totalSalesValue: 0, rating: 4.8, languages: "English,Hindi,Punjabi" },
-    { key: "tarush-auction", name: "Tarush Moudgill", title: "Sales Agent & Auctioneer", bio: "Tarush is a licensed auctioneer and sales agent who thrives under pressure. His auction campaigns consistently achieve results above reserve.", photo: U(AGENT_PHOTOS[5], 600, 600), email: "tarush.auction@a1homes.com.au", phone: "+61 411 001 005", specialisations: "Auction,Sales,Prestige", suburbs: "Toorak,Brighton,South Yarra", yearsExperience: 14, soldCount: 248, totalSalesValue: 760000000, rating: 4.9, languages: "English,Cantonese" },
-    { key: "tarush-sales", name: "Tarush Moudgill", title: "Sales Agent", bio: "Tarush combines a background in interior design with real estate, helping vendors present their homes for maximum impact. He's a favourite across the inner-north.", photo: U(AGENT_PHOTOS[0], 600, 600), email: "tarush.sales@a1homes.com.au", phone: "+61 411 001 006", specialisations: "Sales,Styling,First Home Buyers", suburbs: "Fitzroy,Carlton,South Yarra", yearsExperience: 7, soldCount: 118, totalSalesValue: 210000000, rating: 4.9, languages: "English" },
+    { key: "ravi-principal", name: "Ravi Kumar", title: "Principal & Senior Sales Agent", bio: "With over 18 years in Melbourne real estate, Ravi has negotiated more than $1.2B in sales. Known for his strategic approach and unwavering integrity, he leads our sales team and specialises in prestige homes across the inner-east.", photo: "", email: "ravi@a1homes.com.au", phone: "+61 411 001 001", specialisations: "Prestige Sales,Auction,Investment", suburbs: "Toorak,Kew,Brighton", yearsExperience: 18, soldCount: 312, totalSalesValue: 1240000000, rating: 4.9, languages: "English,Mandarin" },
+    { key: "ravi-senior", name: "Ravi Kumar", title: "Senior Sales Agent", bio: "Ravi brings sharp market intelligence and bilingual fluency to every campaign. He's a top performer across the inner-south with a reputation for record-setting apartment sales.", photo: "", email: "ravi.senior@a1homes.com.au", phone: "+61 411 001 002", specialisations: "Apartment Sales,First Home Buyers,Off-Market", suburbs: "South Yarra,Port Melbourne,Southbank", yearsExperience: 11, soldCount: 204, totalSalesValue: 480000000, rating: 5.0, languages: "English,Mandarin,Cantonese" },
+    { key: "tarush-buyer", name: "Tarush Moudgill", title: "Buyer's Advocate", bio: "Tarush acts exclusively for buyers, sourcing off-market opportunities and negotiating hard. Investors and first-home buyers trust his data-driven approach.", photo: "", email: "tarush@a1homes.com.au", phone: "+61 411 001 003", specialisations: "Buyer Advocacy,Investment,Off-Market", suburbs: "Fitzroy,Carlton,Southbank", yearsExperience: 9, soldCount: 156, totalSalesValue: 290000000, rating: 4.9, languages: "English,French" },
+    { key: "tarush-pm", name: "Tarush Moudgill", title: "Property Manager", bio: "Tarush leads our property management division, looking after a portfolio of 320+ rentals. Landlords value his proactive communication and meticulous inspections.", photo: "", email: "tarush.pm@a1homes.com.au", phone: "+61 411 001 004", specialisations: "Property Management,Leasing,Routine Inspections", suburbs: "Port Melbourne,Southbank,Kew", yearsExperience: 12, soldCount: 0, totalSalesValue: 0, rating: 4.8, languages: "English,Hindi,Punjabi" },
+    { key: "tarush-auction", name: "Tarush Moudgill", title: "Sales Agent & Auctioneer", bio: "Tarush is a licensed auctioneer and sales agent who thrives under pressure. His auction campaigns consistently achieve results above reserve.", photo: "", email: "tarush.auction@a1homes.com.au", phone: "+61 411 001 005", specialisations: "Auction,Sales,Prestige", suburbs: "Toorak,Brighton,South Yarra", yearsExperience: 14, soldCount: 248, totalSalesValue: 760000000, rating: 4.9, languages: "English,Cantonese" },
+    { key: "tarush-sales", name: "Tarush Moudgill", title: "Sales Agent", bio: "Tarush combines a background in interior design with real estate, helping vendors present their homes for maximum impact. He's a favourite across the inner-north.", photo: "", email: "tarush.sales@a1homes.com.au", phone: "+61 411 001 006", specialisations: "Sales,Styling,First Home Buyers", suburbs: "Fitzroy,Carlton,South Yarra", yearsExperience: 7, soldCount: 118, totalSalesValue: 210000000, rating: 4.9, languages: "English" },
   ];
   const agents = await Promise.all(
     agentsData.map(({ key, ...rest }) => db.agent.create({ data: rest }))

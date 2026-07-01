@@ -37,6 +37,7 @@ import {
   BreadcrumbSeparator,
 } from "@/components/ui/breadcrumb";
 import { SectionHeading } from "@/components/shared/section-heading";
+import { AgentPhoto } from "@/components/shared/agent-photo";
 import { StarRating } from "@/components/shared/star-rating";
 import { PropertyCard } from "@/components/shared/property-card";
 import { formatPrice } from "@/lib/format";
@@ -139,12 +140,10 @@ export function AgentDetailPage({ id }: { id: string }) {
         <div className="grid grid-cols-1 gap-8 lg:grid-cols-[320px_1fr] lg:gap-12">
           <div className="mx-auto w-full max-w-xs lg:max-w-none">
             <div className="relative aspect-square overflow-hidden rounded-2xl shadow-luxe">
-              <Image
+              <AgentPhoto
                 src={agent.photo}
-                alt={agent.name}
-                fill
+                name={agent.name}
                 sizes="(max-width: 1024px) 80vw, 320px"
-                className="object-cover"
               />
             </div>
           </div>
